@@ -1,0 +1,29 @@
+# Node
+node_modules/
+dist/
+
+# dotenv environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+
+# Jest cache
+.jest/
+
+# Misc
+*.tgz
+*.log
